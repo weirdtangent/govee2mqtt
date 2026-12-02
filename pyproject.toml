@@ -9,12 +9,12 @@ license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
-    "deepmerge==4.0.0",
+    "deepmerge==4.0.1",
     "paho-mqtt>=2.2.0",
     "pyyaml>=6.0.4",
     "json-logging-graystorm",
     "mqtt-helper-graystorm",
-    "types-pyyaml>=6.0.12.20261113",
+    "types-pyyaml>=6.0.12.20261122",
     "aiohttp>=3.14.5",
 ]
 
@@ -33,7 +33,7 @@ dev = [
 
     # misc
     "jsonschema>=4.26.0",
-    "packaging>=26.3",
+    "packaging>=26.4",
     "attrs>=26.1.0",
 ]
 
